@@ -1,0 +1,13 @@
+{% assign tool = include.tool %}
+<div class="pub-card">
+  <a class="pub-thumb-link" href="{{ tool.url }}" target="_blank" rel="noopener"><img class="pub-thumb" src="{% if tool.image %}{{ tool.image }}{% else %}/assets/images/Logo_AtA.png{% endif %}" alt="{{ tool.title | escape }}"></a>
+  <div class="pub-body">
+    <h4 class="pub-title"><a href="{{ tool.url }}" target="_blank" rel="noopener">{{ tool.title }}</a></h4>
+    <p class="pub-meta">{{ tool.authors }}. {{ tool.year }}.</p>
+    {% if tool.description %}<p class="pub-desc">{{ tool.description }}</p>{% endif %}
+    <div class="pub-actions">
+      <a class="pub-btn" href="{{ tool.url }}" target="_blank" rel="noopener">Open tool</a>
+      {% if tool.code %}<a class="pub-btn" href="{{ tool.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+    </div>
+  </div>
+</div>

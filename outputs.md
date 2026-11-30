@@ -52,6 +52,13 @@ title: Outputs
 {% endfor %}
 </div>
 
+<h3 id="tools">TOOLS</h3>
+<div class="pubs-grid pubs-grid--datasets">
+{% for tool in site.data.tools %}
+  {% include tool-card.html tool=tool %}
+{% endfor %}
+</div>
+
 </div>
 
 <script>

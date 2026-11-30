@@ -1,0 +1,8 @@
+- id: ldm-slicer
+  title: "LDM Slicer"
+  authors: "Anca-Simona Horvath"
+  year: 2026
+  description: "A browser-based slicer for Liquid Deposition Modeling (LDM): clay and paste 3D printing. Load an STL, slice it layer by layer or as a continuous spiral, add infill including minimal surfaces, try curved layers, ruffled walls and loop textures, preview the print and export G-code. No install needed."
+  url: "https://anqua.github.io/LDM-slicer/"
+  code: "https://github.com/anqua/LDM-slicer"
+  image: /assets/images/tools/ldm-slicer.png
