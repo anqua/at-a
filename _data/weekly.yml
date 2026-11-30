@@ -1,8 +1,10 @@
-# One entry per week, newest first. Files live in assets/videos/weekly/<week-start>.mp4 / .jpg
-- week: 2026-11-09
-  label: "Nov 9–15, 2026"
-  title: "Robot meets clay"
-  text: "A delta printer, a nozzle and a lot of clay: fluted and twisted walls, layer by layer, in our Clay3Dp tests."
-  video: /assets/videos/weekly/2026-11-09.mp4
-  poster: /assets/videos/weekly/2026-11-09.jpg
-  alt: "A delta 3D printer extruding clay; a fluted vase and a twisted vase grow layer by layer."
+# Weekly videos on the Activities page, newest first. The section stays hidden while this list is empty.
+# Web copy of each reel: assets/videos/weekly/<week-start>.mp4 (720x1280, ~2 MB) and <week-start>.jpg poster.
+# Example entry (Nov 9-15 reel waiting for approval; its web copy is in D:\SoMe agent\reels\2026-11-09\web):
+# - week: 2026-11-09
+#   label: "Nov 9–15, 2026"
+#   title: "Robot meets clay"
+#   text: "A delta printer, a nozzle and a lot of clay: fluted and twisted walls, layer by layer, in our Clay3Dp tests."
+#   video: /assets/videos/weekly/2026-11-09.mp4
+#   poster: /assets/videos/weekly/2026-11-09.jpg
+#   alt: "A delta 3D printer extruding clay; a fluted vase and a twisted vase grow layer by layer."
