@@ -1,0 +1,18 @@
+{% if site.data.weekly and site.data.weekly.size > 0 %}
+<section class="weekly" aria-labelledby="weekly-title">
+  <h2 class="news-year" id="weekly-title">Weekly videos</h2>
+  <p class="weekly-intro">A short video every week showing how we work in the lab. Also on <a href="https://www.instagram.com/architectura.art/" target="_blank" rel="noopener">Instagram</a>.</p>
+  <div class="weekly-grid">
+  {% for w in site.data.weekly %}
+    <figure class="weekly-card">
+      <video src="{{ w.video }}" poster="{{ w.poster }}" controls playsinline preload="none" aria-label="{{ w.alt | default: w.title | escape }}"></video>
+      <figcaption>
+        <span class="weekly-week">{{ w.label }}</span>
+        <strong class="weekly-title">{{ w.title }}</strong>
+        {% if w.text %}<span class="weekly-text">{{ w.text }}</span>{% endif %}
+      </figcaption>
+    </figure>
+  {% endfor %}
+  </div>
+</section>
+{% endif %}

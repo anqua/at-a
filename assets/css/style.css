@@ -1030,3 +1030,52 @@ main a.pub-thumb-link:hover {
   text-align: center;
   margin: 0 0 0.2em;
 }
+
+/* Weekly videos (Activities page) */
+.weekly { margin-bottom: 3em; }
+.weekly-intro { margin: 0 0 1.2em; color: #555; }
+.weekly-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
+  gap: 1.5em;
+}
+.weekly-card {
+  margin: 0;
+  background: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.weekly-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background: #000;
+  object-fit: cover;
+}
+.weekly-card figcaption {
+  padding: 0.8em 1em 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+}
+.weekly-week {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.75em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #555;
+}
+.weekly-title { font-size: 1em; color: #000; }
+.weekly-text { font-size: 0.85em; color: #555; }
+.weekly-card:first-child .weekly-week::after {
+  content: "Latest";
+  margin-left: 0.6em;
+  padding: 0.05em 0.45em;
+  background: #00ff00;
+  color: #000;
+  border-radius: 4px;
+}
